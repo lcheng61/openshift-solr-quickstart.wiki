@@ -30,3 +30,4 @@
   376  vi schema.xml
   377  git commit -a -m "update schema.xml with the one elgg_solr provided"
   378  git push origin master:master
+  379  mima lovebeauty Lovebeauty2015 
